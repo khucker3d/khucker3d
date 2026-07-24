@@ -59,3 +59,9 @@ This public repository contains a high-level, sanitized overview of the project.
 
 - [QR Code Generator (Python)](https://github.com/khucker3d/cyber-qr-code-generator/tree/main): A tool for generating branded QR code cards for portfolios, resumes, GitHub pages, and project links.
 
+--- 
+
+## Social Engineering Analysis
+
+- [Social Engineering Analysis: Recruitment](https://github.com/khucker3d/cyber-social-engineering-recruitment-analysis): A case study examining an actual suspicious recruiting email campaign that used personalized outreach, vague employment claims, repeated urgency, and requests for professional materials.
+
