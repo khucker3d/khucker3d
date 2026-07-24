@@ -6,7 +6,8 @@ This public repository contains a high-level, sanitized overview of the project.
 
 ---
 
-## Infrastructure & Hardening:
+## Infrastructure:
+
 - [(WIP)Network Security Testing](https://github.com/khucker3d/infa-network-security-testing): Repeatable security tests used to validate the security posture of a home lab network.
 
 - [UPS-Backed Home Network Infrastructure](https://github.com/khucker3d/infra-ups-backed-home-network-power): Deployment and validation of an uninterruptible power supply (UPS) for essential home network and storage infrastructure
@@ -19,18 +20,25 @@ This public repository contains a high-level, sanitized overview of the project.
   
 - [Synology NAS Personal Cloud](https://github.com/khucker3d/cyber-synology-nas/tree/main): A secure, cross-platform personal cloud and shared-storage deployment built with a two-bay Synology NAS, a NAS-rated hard drive, and a managed home network.
 
+
+---
+
+## Hardening:
+
 - [Secure Device Decommissioning](https://github.com/khucker3d/cyber-homelab-project-overview/blob/main/Secure%20Device%20Decommission.md): Established secure device recycling process aligned with data protection best practices and lifecycle security controls
 
-- [Full Drive BitLocker Encryption (Windows 11 Pro)](https://github.com/khucker3d/cyber-homelab-project-overview/blob/main/Full%20Drive%20BitLocker%20Encryption.md): Enabling full disk encryption to protect data, to ensure sensitive data remains protected if a device is lost, stolen, or accessed outside of a trusted boot environment.
+- [Full Drive BitLocker Encryption (Windows 11 Pro)](https://github.com/khucker3d/cyber-homelab-project-overview/blob/main/Full%20Drive%20BitLocker%20Encryption.md): Enabling full disk encryption to protect data and ensure sensitive data remains protected if a device is lost, stolen, or accessed outside of a trusted boot environment.
 
 ---
 
 ## Cyber Labs:
+
 - [Blue Team Detection Cyber Lab](https://github.com/khucker3d/cyber-blue-team-detection-cyber-lab): Hands-on cybersecurity home lab environments for blue team training, log analysis, threat detection, and security monitoring.
 
 ---
 
 ## Detection & Monitoring:
+
 - [Pocket BLE Anomaly Scanner (C++)](https://github.com/khucker3d/cyber-pocket-ble-anomaly-scanner/tree/main): A portable BLE awareness and anomaly monitoring tool built on the ESP32-S3 using the LILYGO T-Display S3.
 
 - [File Integrity Monitor (Python)](https://github.com/khucker3d/cyber-file-integrity-monitor/tree/main): A Python GUI-based File Integrity Monitor for detecting, reviewing, and responding to file changes.
@@ -38,11 +46,13 @@ This public repository contains a high-level, sanitized overview of the project.
 ---
 
 ## Authentication + Credential Hygiene:
+
 - [Secure Password Generator (Python)](https://github.com/khucker3d/cyber-secure-password-generator/tree/main): A tool for generating secure passwords using cryptographically secure randomness.
 
 ---
 
 ## File & Data Security:
+
 - [Secure File Locker (Python)](https://github.com/khucker3d/cyber-secure-file-locker-gui/tree/main): An encryption tool that secures data using AES-GCM and PBKDF2 with password-based protection and integrity validation.
 
 - [PNG Steganography Generator (Python)](https://github.com/khucker3d/cyber-stegovault-png-steganography-tool/tree/main): A tool that securely hides encrypted messages inside PNG images using LSB steganography.
