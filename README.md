@@ -62,12 +62,13 @@ Before transitioning into cybersecurity, I spent over a decade in [Technical Art
 ## Cybersecurity Education:
 
 - [Google Cybersecurity Professional Certificate](https://coursera.org/share/2759831260359195d8b9cac893454577), *March 2026*
-
 - [Google IT Support Profession Certificate](https://www.coursera.org/account/accomplishments/specialization/GDWRXWGU18HC), *June 2026*
-
 - [Google Network Security Certificate](https://www.coursera.org/account/accomplishments/specialization/ZCSA02VKCI5T), *June 2026*
-  
-- _(Future BS degree plan) Computer Networking and Information Technology - Cybersecurity_
+- [Computer Networking and Information Technology](https://www.ccsf.edu/degrees-certificates/computer-networking-and-information-technology) - [Cybersecurity](https://ccsf.curricunet.com/catalog/iq/programs/science-technology-engineering-mathematics/2035/2604), *Spring 2027*
+
+_**Notes:**_ 
+- _Education Goal Timeline: CCSF AS (Fall 2026 - Spring 2027) -> UMGC BS (Fall 2027 - Fall 2028) -> UMGC MS (Winter 2029 - Summer 2029)_
+- _Previous technical Bachelor of Science degree satisfies secondary Bachelor of Science & Master's GEs._
 
 ### Related Education:
 
