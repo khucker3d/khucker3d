@@ -69,6 +69,7 @@ Before transitioning into cybersecurity, I spent over a decade in [Technical Art
 _**Notes:**_ 
 - _Education Goal Timeline: CCSF AS (Fall 2026 - Spring 2027) -> UMGC BS (Fall 2027 - Fall 2028) -> UMGC MS (Winter 2029 - Summer 2029)_
 - _Previous technical Bachelor of Science degree satisfies secondary Bachelor of Science & Master's GEs._
+- _Accounted for 1 semester for each degree's admissions overlap._
 
 ### Related Education:
 
