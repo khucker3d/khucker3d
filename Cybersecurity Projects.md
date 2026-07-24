@@ -9,7 +9,7 @@ This public repository contains a high-level, sanitized overview of the project.
 ## Infrastructure & Hardening:
 - [(WIP)Network Security Testing](https://github.com/khucker3d/infa-network-security-testing): Repeatable security tests used to validate the security posture of a home lab network.
 
-- [UPS-Backed Home Network Infrastructure](https://github.com/khucker3d/infra-ups-backed-home-network-power/tree/main)
+- [UPS-Backed Home Network Infrastructure](https://github.com/khucker3d/infra-ups-backed-home-network-power/tree/main): Deployment and validation of an uninterruptible power supply (UPS) for essential home network and storage infrastructure
 
 - [Enterprise-Inspired Home Network](https://github.com/khucker3d/infra-enterprise-infrastructure-architecture): A professionally engineered, enterprise-inspired home network designed to demonstrate modern network engineering, security architecture, infrastructure operations, monitoring, disaster recovery, and long-term operational management.
   
