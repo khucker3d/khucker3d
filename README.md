@@ -28,20 +28,21 @@ The goal is not only to present finished results, but also to show how I approac
 ## Projects
 _**Documentation Scope:** These public repositories contain a high-level, sanitized overview of my projects. More detailed internal documentation exists separately, including step-by-step walkthroughs, configuration procedures, validation steps, troubleshooting notes, and operational reports. Sensitive environment-specific details have been intentionally excluded for security reasons._
 
-- [Infrastructure & Hardening](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#infrastructure)
+- [Infrastructure](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#infrastructure)
+- [Hardening](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#hardening)
 - [Cyber Labs](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#cyber-labs)
 - [Detection & Monitoring](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#detection--monitoring)
 - [Authentication & Credential Hygiene](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#authentication--credential-hygiene)
 - [File & Data Security](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#file--data-security)
 
-_**Note:** Documentation diagrams and dashboard mockups were generated with AI using sanitized example data.._
+_**Note:** Documentation diagrams and dashboard mockups were generated with AI using sanitized example data._
 
 ---
 
 ## Technical & Bussines Skills:
 - **Scripting Languages:** Python, C++, HTML, JavaScript, PHP, XML
 - **Operating Systems:** Windows, macOS, Linux (Ubuntu, Kali), iOS, Android
-- **Tools:** Wazuh, OpenSearch Docker, VMWare, VirtualBox, VPNs, Endpoint Protection, ChatGPT, Claude, Gemini
+- **Tools:** Wazuh, OpenSearch Docker, VMware, VirtualBox, VPNs, Endpoint Protection, ChatGPT, Claude, Gemini
 - **Concepts & Practices:** SIEM fundamentals, log ingestion and analysis, alert validation, MITRE ATT&CK awareness, basic system hardening, access control concepts, vulnerability awareness, Jira
 - **Core Strengths:** Investigative mindset, problem-solving, detailed documentation, clear and concise communication, cross-functional collaboration, live user support, adaptability, operational discipline, calm under pressure
 
