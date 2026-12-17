@@ -18,6 +18,7 @@ The goal is not only to present finished results, but also to show how I approac
 - SIEM / Log Analysis
 
 ## Projects
+### Personal Projects
 _**Documentation Scope:** These public repositories contain a high-level, sanitized overview of my projects. More detailed internal documentation exists separately, including step-by-step walkthroughs, configuration procedures, validation steps, troubleshooting notes, and operational reports. I intentionally excluded sensitive environment-specific details for security reasons._
 
 - [Infrastructure](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#infrastructure)
@@ -29,6 +30,17 @@ _**Documentation Scope:** These public repositories contain a high-level, saniti
 - [Social Engineering Analysis](https://github.com/khucker3d/khucker3d/blob/main/Cybersecurity%20Projects.md#social-engineering-analysis)
 
 _**Note:** Visual diagrams and dashboard mockups were generated with AI using sanitized example data._
+
+### CCSF School Projects
+*Coming Soon*
+- Information Security
+- Digital Forensics
+- Internet Basics and Intro to HTML
+- Computer Hardware
+- Firewalls
+- Networking
+- Network Security
+- Ethical Hacking
 
 ## Technical & Bussines Skills:
 - **Scripting Languages:** Python, C++, HTML, JavaScript, PHP, XML
