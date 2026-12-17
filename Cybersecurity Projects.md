@@ -8,7 +8,7 @@ This public repository contains a high-level, sanitized overview of the project.
 
 ## Infrastructure:
 
-- [(WIP)Network Security Testing](https://github.com/khucker3d/infa-network-security-testing): Repeatable security tests used to validate the security posture of a home lab network.
+- [(WIP)Network Security Testing](https://github.com/khucker3d/infra-network-security-testing): Repeatable security tests used to validate the security posture of a home lab network.
 
 - [UPS-Backed Home Network Infrastructure](https://github.com/khucker3d/infra-ups-backed-home-network-power): Deployment and validation of an uninterruptible power supply (UPS) for essential home network and storage infrastructure
 
